@@ -1,20 +1,20 @@
 {
-  "name": "xy",
-  "package": "xy",
-  "version": "1.0.0",
-  "title": "مكتبة xy — مكتبة reflex_xy للغة APL للغة APL",
-  "description": "مكتبة reflex_xy للغة APL. كلمات عربية للغة APL تلف حزمة reflex_xy.",
-  "entry": "xy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xy"
+ "name": "xy",
+ "package": "xy",
+ "version": "1.0.0",
+ "title": "مكتبة xy للغة APL",
+ "description": "مكتبة reflex_xy للغة APL. كلمات عربية للغة APL تلف حزمة reflex_xy.",
+ "entry": "xy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xy"
 }
